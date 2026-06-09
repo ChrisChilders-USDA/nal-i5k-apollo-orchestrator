@@ -1,0 +1,15 @@
+[submodule "repos/Apollo3"]
+	path = repos/Apollo3
+	url = https://github.com/USDA-REE-ARS/nal-i5k-apollo3.git
+
+[submodule "repos/jbrowse-apollo-infra"]
+	path = repos/jbrowse-apollo-infra
+	url = https://github.com/USDA-REE-ARS/nal-i5k-jbrowse-apollo-infra.git
+
+[submodule "repos/nal-i5k-jb2-assembly-picker"]
+	path = repos/nal-i5k-jb2-assembly-picker
+	url = https://github.com/USDA-REE-ARS/nal-i5k-jb2-assembly-picker.git
+
+[submodule "repos/ConvertJbrowse1toJBrowse2"]
+	path = repos/ConvertJbrowse1toJBrowse2
+	url = https://github.com/USDA-REE-ARS/ConvertJbrowse1toJBrowse2.git
